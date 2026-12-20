@@ -7,3 +7,4 @@ _gt: gt completion
 _hugo: hugo completion zsh
 _op: op completion zsh
 _rustup: rustup completions zsh
+_zizmor: zizmor --completions=zsh
