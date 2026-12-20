@@ -1,4 +1,3 @@
-fpath+=~/bin/.zfunc/
 fpath+=~/.conf/zsh/_zfunc
 fpath+=/opt/homebrew/share/zsh/site-functions
 autoload -U is-at-least
